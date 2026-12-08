@@ -237,29 +237,39 @@ ul li a:hover {
 .but:hover {
     background-color: rgb(141, 51, 161);
 }
-
+.buto{
+    color: white;
+    background-color: #925a96;
+    width: 50px;
+    height: 25px;
+    
+}
 
 
 
 /* تنسيق5 */
 
 #one{
-     background-image: url(وظائف+دروس/10e930659cd4f5a0b7d73937d14cbfd5.jpg);
+     background-image: url("10e930659cd4f5a0b7d73937d14cbfd5.jpg");
+     background-repeat: no-repeat;
      font-family:monospace;
      font-size: 20px;
      font-weight: bold; 
      display:flex;
      flex-direction: column;
+     text-align: center;
      justify-content: center; 
      align-items: center;
      border: 5px solid rgb(101, 12, 74); 
      height: 250px;
      width:850px;
-     margin-left: auto;
-     margin-right: auto;
+     margin: 0 auto 50px;
+     max-width: 90%;
+     min-height: 250px;
+    padding: 20px;
+    box-sizing: border-box;
 } 
-
-.foo{
+/* .foo{
     display: flex;
     justify-content: flex-start;
     align-items: start;
@@ -279,7 +289,48 @@ ul li a:hover {
     padding:10px;
     margin: 0;
     font-size: 25px;
-} 
+}  */
+ .fiveo {
+    background-color: rgb(104, 68, 112);
+    color: white;
+    padding: 20px;
+    border-radius: 15px;
+    font-size: 16px;
+    box-sizing: border-box;
+}
+.foo {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1.3fr;
+    direction: rtl;
+    align-items: start;
+    gap: 35px;
+    padding: 25px 35px;
+}
+.foo ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+.five {
+    text-align: right;
+    padding: 10px;
+    margin: 0;
+    font-size: 20px;
+}
+/* عناوين تواصل معنا وخدماتنا */
+.foo h4 {
+    font-size: 25px;
+    font-weight: bold;
+}
+
+/* المحتوى داخل القوائم */
+.foo ul li {
+    font-size: 19px;
+    font-weight: normal;
+}
+.foo ul:first-child {
+    margin-left: -20px;
+}
 /* nav شاشة لاب */
 @media screen and (min-width: 601px) and (max-width: 900px) {
     nav ul.zero {
@@ -519,3 +570,107 @@ ul li a:hover {
 
 }
 
+/* شاشة التابلت */
+@media screen and (min-width: 601px) and (max-width: 900px) {
+    #one {
+        width: 90%;
+        min-height: 220px;
+        padding: 20px;
+        box-sizing: border-box;
+    }
+
+    #one h1 {
+        font-size: 30px;
+    }
+
+    #one h3 {
+        font-size: 19px;
+    }
+}
+
+/* شاشة الهاتف */
+@media screen and (max-width: 600px) {
+    #one {
+        width: 92%;
+        min-height: 190px;
+        padding: 15px;
+        margin-bottom: 35px;
+        box-sizing: border-box;
+    }
+
+    #one h1 {
+        font-size: 23px;
+        line-height: 1.6;
+    }
+
+    #one h3 {
+        font-size: 15px;
+        line-height: 1.8;
+    }
+}
+@media screen and (max-width: 768px) {
+    .foo {
+        grid-template-columns: 1fr 1fr;
+        gap: 25px;
+        padding: 20px;
+    }
+
+    .foo ul h4 {
+        font-size: 22px;
+    }
+
+    .foo ul li {
+        font-size: 17px;
+        margin-bottom: 10px;
+    }
+
+    .foo input {
+        max-width: 100%;
+        box-sizing: border-box;
+    }
+}
+@media screen and (max-width: 480px) {
+    .fiveo {
+        padding: 15px 10px;
+        border-radius: 10px;
+    }
+
+    .foo {
+        grid-template-columns: 1fr;
+        gap: 20px;
+        padding: 10px;
+        text-align: center;
+    }
+
+    .foo ul {
+        width: 100%;
+        text-align: center;
+    }
+
+    .foo ul h4 {
+        font-size: 21px;
+        margin-bottom: 12px;
+    }
+
+    .foo ul li {
+        font-size: 16px;
+        margin-bottom: 10px;
+    }
+
+    .foo input:not([type="radio"]) {
+        width: 90%;
+        max-width: 300px;
+        padding: 9px;
+        box-sizing: border-box;
+    }
+
+    .foo button {
+        margin-top: 12px;
+        padding: 8px 25px;
+    }
+
+    .five {
+        font-size: 15px;
+        text-align: center;
+    }
+}
